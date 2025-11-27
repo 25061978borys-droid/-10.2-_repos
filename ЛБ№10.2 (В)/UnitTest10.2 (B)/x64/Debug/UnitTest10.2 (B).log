@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest10.2 (B).cpp
+D:\навчання\Алгоритмізація та програмування\ЛБ№10.2 (В)\UnitTest10.2 (B)\UnitTest10.2 (B).cpp(16,10): error C1083: Cannot open include file: '../pchLib/pch.h': No such file or directory
+  (compiling source file '/UnitTest10.2%20(B).cpp')
+  
